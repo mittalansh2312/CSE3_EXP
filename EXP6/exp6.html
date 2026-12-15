@@ -1,0 +1,120 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>ShopEasy</title>
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+
+    body {
+      background-color: #f8f9fa;
+    }
+
+    .top-bar {
+      background-color: #1f1f1f;
+      color: #ffffff;
+      text-align: center;
+      padding: 15px 0;
+    }
+
+    .top-bar h1 {
+      font-size: 24px;
+    }
+
+    .container {
+      display: flex;
+      justify-content: center;
+      padding: 30px 15px;
+    }
+
+    .product-card {
+      background-color: #ffffff;
+      width: 340px;
+      padding: 16px;
+      border: 1px solid #e0e0e0;
+      border-radius: 6px;
+    }
+
+    .image-box {
+      background-color: #eeeeee;
+      width: 100%;
+      height: 220px;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      margin-bottom: 14px;
+    }
+
+    .image-box img {
+      max-width: 100%;
+      max-height: 100%;
+    }
+
+    .product-title {
+      font-size: 16px;
+      color: #111111;
+      margin-bottom: 6px;
+    }
+
+    .product-desc {
+      font-size: 12px;
+      color: #666666;
+      margin-bottom: 12px;
+    }
+
+    .price-box {
+      margin-bottom: 14px;
+      font-size: 15px;
+      font-weight: bold;
+      color: #1b873f;
+    }
+
+    .price-box strike {
+      color: #999999;
+      font-weight: normal;
+      font-size: 13px;
+      margin-left: 8px;
+    }
+
+    .add-btn {
+      width: 100%;
+      background-color: #0b69d4;
+      color: #ffffff;
+      border: none;
+      padding: 10px;
+      font-size: 14px;
+      border-radius: 4px;
+      cursor: pointer;
+    }
+  </style>
+</head>
+<body>
+
+  <div class="top-bar">
+    <h1>ShopEasy</h1>
+  </div>
+
+  <div class="container">
+    <div class="product-card">
+      <div class="image-box">
+        <img src="/shopping.webp" alt="Classic Cotton T-Shirt">
+      </div>
+      
+      <h2 class="product-title">Classic Cotton T-Shirt</h2>
+      <p class="product-desc">Soft, breathable cotton. Regular fit. Available in multiple colors.</p>
+      
+      <div class="price-box">
+        ₹799 <strike>₹1,199</strike>
+      </div>
+      
+      <button class="add-btn">Add to Cart</button>
+    </div>
+  </div>
+
+</body>
+</html>
